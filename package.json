@@ -5,8 +5,10 @@
   "main": "Bot/Index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "start": "node Bot/Index.js"
+    "start": "node Bot/Index.js",
+    "dev":   "nodemon Bot/Index.js"
   },
+  "workspaces": ["Bot", "BDD"],
   "repository": {
     "type": "git",
     "url": "git+https://github.com/Joseca198/Bismark-JS-BOT.git"
