@@ -1,6 +1,9 @@
 require('dotenv').config();
 const { Client, IntentsBitField, EmbedBuilder } = require('discord.js');
 const eventHandler = require('./handlers/eventHandler');
+// const { runMigrations } = require('../BDD/migrate');
+
+// runMigrations();
 
 const client = new Client({
     intents: [

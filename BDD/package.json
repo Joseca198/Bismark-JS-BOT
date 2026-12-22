@@ -1,0 +1,5 @@
+{
+  "name": "bismark-bdd",
+  "version": "1.0.0",
+  "main": "database.js"
+}
